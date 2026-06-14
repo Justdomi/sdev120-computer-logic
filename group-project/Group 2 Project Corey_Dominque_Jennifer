@@ -1,0 +1,116 @@
+def main():
+
+   # Variable initializations
+   firstName = ""
+   lastName = ""
+   employeeID = 0
+   dependents = 0
+   hoursWorked = 0.0
+   salary = 0.0
+   hourlyRate = 0.0
+   grossPay = 0.0
+
+   # Load employee database (from spreadsheet)
+   # Each record has: Name, Employee Num, Salary, Dependents, Years Worked
+   import pandas as pd
+import os
+   employeeDatabase = pd.read_excel("Employee Spreadsheet.xlsx")
+
+   # Input section
+   employeeID = int(input("Enter employee ID: "))
+   hoursWorked = float(input("Enter number of hours worked: "))
+
+   # Lookup employee record by ID
+   if employeeID in employeeDatabase['EmployeeNum'].values:
+        employee_record = employeeDatabase[employeeDatabase['EmployeeNum'] == employeeID].iloc[0]
+        name_parts = employee_record['Name'].split()
+        firstName = name_parts[0]
+        lastName = " ".join(name_parts[1:]) if len(name_parts) > 1 else ""
+        dependents = employee_record['Dependents']
+        salary = employee_record['Salary']
+   else:
+        print("Error: Employee ID not found.")
+        return
+
+   # Compute hourly rate (assuming 2080 work hours per year)
+   hourlyRate = salary / 2080
+
+   # Calculate gross pay
+   grossPay = hoursWorked * hourlyRate
+
+   # Display results
+   print("-----------------------------------------")
+   print("Employee Name: " + firstName + " " + lastName)
+   print("Employee ID: " + str(employeeID))
+   print("Dependents: " + str(dependents))
+   print("Hourly Rate: $" + str(hourlyRate))
+   print("Hours Worked: " + str(hoursWorked))
+   print("Gross Pay: $" + str(grossPay))
+   print("-----------------------------------------")
+
+
+hoursWorked = float(input("Enter hours worked: "))
+hourlyRate = float(input("Enter hourly rate: "))
+
+if hoursWorked <= 40:
+    regularPay = hoursWorked * hourlyRate
+    overtimePay = 0
+else:
+    regularPay = 40 * hourlyRate
+    overtimeHours = hoursWorked - 40
+    overtimePay = overtimeHours * hourlyRate * 1.5
+
+grossPay = regularPay + overtimePay
+
+print("Gross Pay:", grossPay)
+
+
+# grossPay is already calculated above, so no input is needed here
+
+stateTaxRate = 0.056
+federalTaxRate = 0.079
+
+stateTax = grossPay * stateTaxRate
+federalTax = grossPay * federalTaxRate
+
+totalTax = stateTax + federalTax
+
+print("State Tax:", stateTax)
+print("Federal Tax:", federalTax)
+print("Total Tax:", totalTax)
+
+
+# Step 8: Display results
+print("Gross pay pre-tax: $" + str(grossPay))
+print("Employee Name: " + firstName + " " + lastName)
+print("Employee ID: " + str(employeeID))
+print("Dependents: " + str(dependents))
+print("Hourly Rate: $" + str(hourlyRate))
+print("Hours Worked: " + str(hoursWorked))
+
+# Step 9: Record results in output spreadsheet
+
+output_file = "Employee_Payroll_Results.xlsx"
+columns = ["Name", "Employee Num", "Salary", "Dependents", "Hours Worked", "Hourly Rate", "Gross Pay"]
+
+# Prepare the new record
+new_record = {
+    "Name": firstName + " " + lastName,
+    "Employee Num": employeeID,
+    "Salary": salary,
+    "Dependents": dependents,
+    "Hours Worked": hoursWorked,
+    "Hourly Rate": hourlyRate,
+    "Gross Pay": grossPay
+}
+
+# Check if output file exists
+if os.path.exists(output_file):
+    results_df = pd.read_excel(output_file)
+    results_df = results_df.append(new_record, ignore_index=True)
+else:
+    results_df = pd.DataFrame([new_record], columns=columns)
+
+results_df.to_excel(output_file, index=False)
+
+print("Results have been recorded in Employee_Payroll_Results.xlsx")

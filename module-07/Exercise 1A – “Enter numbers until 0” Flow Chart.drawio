@@ -1,0 +1,52 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0" version="28.2.5">
+  <diagram name="Page-1" id="HYw5YVkOsuQJDVsloPRL">
+    <mxGraphModel dx="1201" dy="1830" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="7jydcF_ZlzxEUEEUf5oV-20" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="7jydcF_ZlzxEUEEUf5oV-1" target="7jydcF_ZlzxEUEEUf5oV-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="7jydcF_ZlzxEUEEUf5oV-1" value="Start" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;fillColor=#60a917;fontColor=#ffffff;strokeColor=#2D7600;" vertex="1" parent="1">
+          <mxGeometry x="352.5" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7jydcF_ZlzxEUEEUf5oV-6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="7jydcF_ZlzxEUEEUf5oV-2" target="7jydcF_ZlzxEUEEUf5oV-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="7jydcF_ZlzxEUEEUf5oV-2" value="Input number&amp;nbsp;&lt;div&gt;(0 to quit)&lt;/div&gt;" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=1;arcSize=12;size=0.23;fillColor=#dae8fc;gradientColor=#7ea6e0;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="322.5" y="110" width="155" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="7jydcF_ZlzxEUEEUf5oV-5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="7jydcF_ZlzxEUEEUf5oV-3" target="7jydcF_ZlzxEUEEUf5oV-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="7jydcF_ZlzxEUEEUf5oV-19" value="No" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="7jydcF_ZlzxEUEEUf5oV-5">
+          <mxGeometry x="-0.3997" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7jydcF_ZlzxEUEEUf5oV-3" value="Is number = 0?" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;fillColor=#dae8fc;gradientColor=#7ea6e0;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="350" y="240" width="100" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="7jydcF_ZlzxEUEEUf5oV-4" value="Stop" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;fillColor=#e51400;fontColor=#ffffff;strokeColor=#B20000;" vertex="1" parent="1">
+          <mxGeometry x="350" y="410" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7jydcF_ZlzxEUEEUf5oV-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="7jydcF_ZlzxEUEEUf5oV-2" target="7jydcF_ZlzxEUEEUf5oV-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="220" y="160" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="220" y="156" />
+              <mxPoint x="220" y="150" />
+              <mxPoint x="190" y="150" />
+              <mxPoint x="190" y="290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7jydcF_ZlzxEUEEUf5oV-16" value="Yes" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="7jydcF_ZlzxEUEEUf5oV-15">
+          <mxGeometry x="0.6858" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

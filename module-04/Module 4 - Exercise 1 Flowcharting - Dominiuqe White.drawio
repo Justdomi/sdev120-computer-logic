@@ -1,0 +1,102 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0" version="28.2.3">
+  <diagram name="Page-1" id="7kJyUst3MfiS4c_SPVy9">
+    <mxGraphModel dx="1201" dy="730" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="SApSm0Wp0VI1C1ihQSq_-1" value="Start Target &amp;lt;73" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="375" y="40" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="SApSm0Wp0VI1C1ihQSq_-5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="SApSm0Wp0VI1C1ihQSq_-3" target="SApSm0Wp0VI1C1ihQSq_-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SApSm0Wp0VI1C1ihQSq_-2" value="&lt;pre&gt; Prompt: &quot;Guess a&lt;/pre&gt;&lt;pre&gt;number &lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-family: Helvetica; white-space: normal;&quot;&gt;between &lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-family: Helvetica; white-space: normal;&quot;&gt;1  &lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-family: Helvetica; white-space: normal;&quot;&gt;│&lt;/span&gt;&lt;/pre&gt;&lt;pre&gt;│ and 100&quot;&lt;/pre&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="353" y="120" width="145" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="SApSm0Wp0VI1C1ihQSq_-14" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="SApSm0Wp0VI1C1ihQSq_-4" target="SApSm0Wp0VI1C1ihQSq_-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SApSm0Wp0VI1C1ihQSq_-20" value="Yes" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="SApSm0Wp0VI1C1ihQSq_-14">
+          <mxGeometry x="-0.1121" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SApSm0Wp0VI1C1ihQSq_-22" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="SApSm0Wp0VI1C1ihQSq_-4" target="SApSm0Wp0VI1C1ihQSq_-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SApSm0Wp0VI1C1ihQSq_-4" value="&lt;pre&gt;Is guess &lt;/pre&gt;&lt;pre&gt;= target?  &lt;/pre&gt;" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="367" y="350" width="116" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="SApSm0Wp0VI1C1ihQSq_-6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="SApSm0Wp0VI1C1ihQSq_-2" target="SApSm0Wp0VI1C1ihQSq_-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="426" y="210" as="sourcePoint" />
+            <mxPoint x="425" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SApSm0Wp0VI1C1ihQSq_-3" value="&lt;pre&gt;Input guess &lt;/pre&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="368" y="240" width="115" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="SApSm0Wp0VI1C1ihQSq_-30" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="SApSm0Wp0VI1C1ihQSq_-7" target="SApSm0Wp0VI1C1ihQSq_-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SApSm0Wp0VI1C1ihQSq_-31" value="Yes" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="SApSm0Wp0VI1C1ihQSq_-30">
+          <mxGeometry x="0.1494" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SApSm0Wp0VI1C1ihQSq_-7" value="Is guess &amp;gt; Target?" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="650" y="365" width="92" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="SApSm0Wp0VI1C1ihQSq_-16" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="SApSm0Wp0VI1C1ihQSq_-9" target="SApSm0Wp0VI1C1ihQSq_-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SApSm0Wp0VI1C1ihQSq_-9" value="&lt;pre&gt;Yes Correct&lt;/pre&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="368" y="540" width="115" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="SApSm0Wp0VI1C1ihQSq_-10" value="END" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="375" y="870" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="SApSm0Wp0VI1C1ihQSq_-15" value="" style="shape=waypoint;sketch=0;size=6;pointerEvents=1;points=[];fillColor=default;resizable=0;rotatable=0;perimeter=centerPerimeter;snapToPoint=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="415" y="870" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="SApSm0Wp0VI1C1ihQSq_-21" value="" style="shape=waypoint;sketch=0;size=6;pointerEvents=1;points=[];fillColor=default;resizable=0;rotatable=0;perimeter=centerPerimeter;snapToPoint=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="660" y="395" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="SApSm0Wp0VI1C1ihQSq_-23" value="&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Output:&quot;Too low. Try again.&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="636" y="520" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="SApSm0Wp0VI1C1ihQSq_-25" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="SApSm0Wp0VI1C1ihQSq_-24" target="SApSm0Wp0VI1C1ihQSq_-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SApSm0Wp0VI1C1ihQSq_-24" value="Output &quot;high,Try again" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="636" y="680" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="SApSm0Wp0VI1C1ihQSq_-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.495;entryY=0.149;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="SApSm0Wp0VI1C1ihQSq_-23" target="SApSm0Wp0VI1C1ihQSq_-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SApSm0Wp0VI1C1ihQSq_-32" value="NO" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="SApSm0Wp0VI1C1ihQSq_-26">
+          <mxGeometry x="0.017" y="2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SApSm0Wp0VI1C1ihQSq_-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.564;entryY=0.31;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="SApSm0Wp0VI1C1ihQSq_-23" target="SApSm0Wp0VI1C1ihQSq_-15">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="686" y="310" as="sourcePoint" />
+            <mxPoint x="415" y="510" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="686" y="520" />
+              <mxPoint x="686" y="400" />
+              <mxPoint x="415" y="400" />
+              <mxPoint x="415" y="880" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SApSm0Wp0VI1C1ihQSq_-28" value="Text" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="SApSm0Wp0VI1C1ihQSq_-27">
+          <mxGeometry x="-0.6115" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
